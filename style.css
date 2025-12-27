@@ -84,6 +84,10 @@
     color: var(--title);
 }
 
+.wrapper {
+    padding: 89px 163px 128px 165px;
+}
+
 /* Контейнер */
 
 .container {
@@ -325,6 +329,10 @@
         gap: 32px;
     }
 
+    .wrapper {
+        padding: 28px 80px 80px;
+    }
+
 }
 
 @media (max-width: 375px) {
@@ -369,5 +377,9 @@
     .cards__title {
         white-space: nowrap;
         /* цифры 2022 переносилась на след. строку, не поняла как по-другому это пофиксить*/
+    }
+
+    .wrapper {
+        padding: 28px 16px 80px;
     }
 }
